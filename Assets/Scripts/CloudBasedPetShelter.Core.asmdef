@@ -1,0 +1,14 @@
+{
+    "name": "CloudBasedPetShelter.Core",
+    "rootNamespace": "CloudBasedPetShelter",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
